@@ -2,6 +2,7 @@ import "./App.css";
 import NavBar from "./components/NavBar";
 import NavBarButton from "./components/NavBarButton";
 import TempTable from "./components/TempTable";
+import TempTableElement from "./components/TempTableElement";
 
 function App() {
   return (
@@ -12,7 +13,11 @@ function App() {
         <NavBarButton onClick={() => console.log("2")}>Button 2</NavBarButton>
         <NavBarButton onClick={() => console.log("3")}>Button 3</NavBarButton>
       </NavBar>
-      <TempTable header="Temperatures">jd</TempTable>
+      <TempTable header="Temperatures" className="list-group temperature-table">
+        <TempTableElement className="list-group-item temperature-table-element">
+          Null
+        </TempTableElement>
+      </TempTable>
     </>
   );
 }
